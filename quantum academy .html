@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATOMIC LAB</title>
+    <link rel="icon" href="al.jpg">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .hero{
+            min-height: 70vh;
+            background-image:url(growtika.jpg) ;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        h1{
+            color: white;
+            text-align: center;
+        }
+        .content h1{
+            font-size: 35px;
+            margin-bottom: 20px;
+        }
+
+        body{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+             
+        }
+        .container{
+            width: 92%;
+            margin: auto;
+            height: 100%;
+            margin-top: 30px; 
+        }
+       
+        .container .input-box{
+            margin-top: 20px;
+            
+        }
+        .form .input-box{
+            width: 100%;
+            margin-top: #333;
+        }
+        
+        .form-text {
+           font-size: .875em;
+           margin-bottom: 20px;
+           color: #797979;
+        }
+        
+        .form :where(.input-box input, .select-box) {
+            position: relative;
+            height: 50px;
+            width: 100%;
+            outline: none;
+            font-size: 1rem;
+            margin-top: 8px;
+            border: 1px solid #490505;
+            border-radius: 6px;
+            padding: 0 15px;
+        }
+        .form .column{
+            display: flex;
+            column-gap: 15px;
+        }
+        .form .gender-box{
+            margin-top: 20px;
+            
+        }
+        .gender input {
+            accent-color:  rgb(188, 100, 220);;
+        }
+        .form :where(.gender-option, .gender){
+            display: flex;
+            align-items: center;
+            column-gap: 50px;
+            flex-wrap: wrap;
+            
+        }
+        .gender-box h3{
+            color: #333;
+            font-size: 1rem;
+            font-weight: 400;
+            margin-bottom: 10px;
+        }
+        .form :where(.gender input, .gender label) {
+            cursor: pointer;
+        }
+        .select-box select{
+            height: 100%;
+            width: 100%;
+            outline: none;
+            border: none;
+            color:grey;
+            font-size: 1rem;
+
+        }
+        .form button{
+            height: 55px;
+            width: 20%;
+            color: #fff;
+            font-size: 1rem;
+            border: none;
+            margin-top: 30px;
+            cursor: pointer;
+            border-radius: 6px;
+            font-weight: 400;
+            transition: all 0.2s ease;
+            background-color: rgb(37, 9, 47);
+        }
+        .form button:hover{
+            background-color: rgb(88, 56, 250);
+        }
+         
+        .nav-container{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            background-color: rgb(18, 18, 73);
+            padding: .5rem .2rem;
+        }
+        .logo{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo img{
+            height: 60px;
+        }
+        .nav-links{
+            padding: 8px 9px;
+            font-size: 1rem;
+        }
+        ul{
+            display: flex;
+        }
+        ul li{
+            list-style-type: none;
+        }
+        ul li a{
+            text-decoration: none;
+            color: white;
+        }
+        ul li a:hover{
+            padding: 6px 9px;
+            color: black;
+        }
+        .active{
+            color: black;
+            padding: 6px 9px;
+            border-radius: 11px;
+            background-color: crimson;
+        }
+
+        
+
+    </style>
+</head>
+<body>
+    <div class="logo">
+
+    </div>
+    <div class="nav-container">
+        <div class="container">
+            <div class="logo">
+                <a href="quantum academy .html"><img src="logan.jpg" alt="image of a logan logo"></a> 
+                
+                <ul>
+                    <li class="nav-links"><a href="/" class="nav-links">Home</a></li>
+                    <li class="nav-links"><a href="/" class="nav-links">courses</a></li>
+                    <li class="nav-links"><a href="/quantum academy .html" class="active">apply</a></li>
+                    <li class="nav-links"><a href="/" class="nav-links">contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </div> 
+    <div class="hero">
+        <div class="content">
+            <h1>take a step into the world of science</h1>
+        </div>
+    </div>
+
+    <div class="form">
+        <div class="container">
+            <form action="#">
+                <div class="input-box">
+                    <label>Email</label>
+                    <input type="text" placeholder="Enter email address" required/>
+                </div>
+                 <div class="column">
+                  <div class="input-box">
+                    <label>Password</label>
+                    <input type="password" placeholder="Enter password"required/>
+                    <div class="form-text">
+                        "Your password must be 8-20 characters long, contain letters and numbers, and must not contain spaces, special characters, or emoji."
+                    </div>
+                    
+                    </div>
+
+                     <div class="input-box">
+                    <label>Confirm password</label>
+                    <input type="password" placeholder="confirm Password"required/>
+                    <div class="form-text">
+                        "Your password must be 8-20 characters long, contain letters and numbers, and must not contain spaces, special characters, or emoji."
+                    </div>
+                    
+                </div>
+                </div>
+
+                 <div class="input-box">
+                    <label>Full name</label>
+                    <input type="text" placeholder="Enter full name"required/>
+                </div>
+
+                <div class="input-box">
+                    <label>other name</label>
+                    <input type="text" placeholder="Enter other name"required/>
+                </div>
+
+                <div class="input-box">
+                    <label>last name</label>
+                    <input type="text" placeholder="Enter last name"required/>
+                </div>
+
+                <div class="input-box">
+                    <label>date of birth</label>
+                    <input type="date" placeholder="mm/dd/yy"required/>
+                </div>
+
+                 <label>country</label>
+                    <div class="select-box">
+                    <select>
+                        <option hidden>select country</option>
+                        <option>Nigeria</option>
+                        <option>America</option>
+                        <option>Senegal</option>
+                        <option>Ghana</option>
+                        <option>Benin republic</option>
+                        <option> china</option>
+                    </select>
+
+                </div>
+                    <label>state of origin</label>
+                <div class="select-box">
+                    <select>
+                        <option hidden>selsct state</option>
+                        <option>Lagos</option>
+                        <option>Imo</option>
+                        <option>Ogun</option>
+                        <option>Ondo</option>
+                        <option>Ibadan</option>
+                        <option>Abia</option>
+                    </select>
+                </div>
+
+                <div class="gender-box">
+                    <h3>Gender</h3>
+                    <div class="gender-option">
+                        <div class="gender">
+                            <input type="radio" id="check-male" name="gender"checked />
+                            <label for="check-male">Male</label>
+                        </div>
+
+                        <div class="gender">
+                            <input type="radio" id="check-female" name="gender" checked/>
+                            <label for="check-female">Female</label>
+                        </div>
+
+                        <div class="gender">
+                            <input type="radio" id="check-other" name="gender" chec ked/>
+                            <label for="check-other">prefer not to say</label>
+                        </div>
+                    </div>
+                </div>
+
+                <label>mode of learining</label>
+                <div class="select-box">
+                    <select>
+                        <option hidden>selct preffered learning mode</option>
+                        <option>Physical</option>
+                        <option>Online</option>
+                    </select>
+                </div>
+
+                <label>preferred course of study</label>
+                <div class="select-box">
+                    <select>
+                        <option hidden>select course</option>
+                        <option>concept of electrolysis</option>
+                        <option>newton laws</option>
+                        <option>john daltons theory</option>
+                    </select>
+                </div>
+                <button>sumbit</button>
+            </form>
+        </div>
+    </div>
+   
+</body>
+<footer class="footer">
+    <div class="container">
+        
+    </div>
+   
+
+</footer>
+</html>
